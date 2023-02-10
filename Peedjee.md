@@ -5,7 +5,7 @@
 # Continuous documentation for your python code
 
 ## Anastasiia Tymoshchuk
-###_Associate director of Engineering @Soundwide, Berlin_
+_Associate director of Engineering @Soundwide, Berlin_
 
 https://fosdem.org/2023/schedule/event/python_continuous_documentation/
 
