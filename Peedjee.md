@@ -14,7 +14,7 @@ https://fosdem.org/2023/schedule/event/python_continuous_documentation/
 
 Slides: https://fosdem.org/2023/schedule/event/python_continuous_documentation/attachments/slides/5929/export/events/attachments/python_continuous_documentation/slides/5929/ContinuousDocumentationSlides.pdf
 
-#**Plan:**
+**Plan:**
 
 1. Introduction et contexte
 2. Résumé de la conférence
