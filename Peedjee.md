@@ -1,9 +1,10 @@
 # Atelier de recherches encadrées 2022-2023
 
-### FOSDEM 2023
-# Continuous documentation for your python code
+## TP:  FOSDEM 2023
 
-## Anastasiia Tymoshchuk
+### Continuous documentation for your python code
+
+### Anastasiia Tymoshchuk
 _Associate director of Engineering @Soundwide, Berlin_
 
 https://fosdem.org/2023/schedule/event/python_continuous_documentation/
