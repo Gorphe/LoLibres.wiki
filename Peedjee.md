@@ -19,6 +19,8 @@ Slides: https://fosdem.org/2023/schedule/event/python_continuous_documentation/a
 1. Introduction et contexte
 2. Résumé de la conférence
 3. Synthèse
+
+
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
 | --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
 | Continuous documentation for your code  | Sunday | UD2.218A | Python | 15:00 | 15:30 |
