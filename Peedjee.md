@@ -12,15 +12,11 @@ _Associate director of Engineering @Soundwide, Berlin_
 [Lien vers la page de la conférence](https://fosdem.org/2023/schedule/event/python_continuous_documentation/)
 
 
-
-[Slides](https://fosdem.org/2023/schedule/event/python_continuous_documentation/attachments/slides/5929/export/events/attachments/python_continuous_documentation/slides/5929/ContinuousDocumentationSlides.pdf)
-
-
-
 |             Title                       |  Day   |  Room    | Track  | Start |  End  | 
 | --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
 | Continuous documentation for your code  | Sunday | UD2.218A | Python | 15:00 | 15:30 |
 
+[Lien vers les slides](https://fosdem.org/2023/schedule/event/python_continuous_documentation/attachments/slides/5929/export/events/attachments/python_continuous_documentation/slides/5929/ContinuousDocumentationSlides.pdf)
 
 **Plan:**
 
