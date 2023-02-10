@@ -10,9 +10,16 @@ _Associate director of Engineering @Soundwide, Berlin_
 https://fosdem.org/2023/schedule/event/python_continuous_documentation/
 
 
-![](https://fosdem.org/2023/schedule/speaker/anastasiia_tymoshchuk/848f72d54abe289bb0ae979faa6edb294a477245545cfc501d0173f27526cd75.jpg)
+[Lien vers la page](https://fosdem.org/2023/schedule/speaker/anastasiia_tymoshchuk/848f72d54abe289bb0ae979faa6edb294a477245545cfc501d0173f27526cd75.jpg)
 
 [Slides](https://fosdem.org/2023/schedule/event/python_continuous_documentation/attachments/slides/5929/export/events/attachments/python_continuous_documentation/slides/5929/ContinuousDocumentationSlides.pdf)
+
+
+
+|             Title                       |  Day   |  Room    | Track  | Start |  End  | 
+| --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
+| Continuous documentation for your code  | Sunday | UD2.218A | Python | 15:00 | 15:30 |
+
 
 **Plan:**
 
@@ -20,10 +27,6 @@ https://fosdem.org/2023/schedule/event/python_continuous_documentation/
 2. Résumé de la conférence
 3. Synthèse
 
-
-|             Title                       |  Day   |  Room    | Track  | Start |  End  | 
-| --------------------------------------- |:------:|:--------:|:------:|:-----:|------:|
-| Continuous documentation for your code  | Sunday | UD2.218A | Python | 15:00 | 15:30 |
 
 
 ## 1. Introduction et contexte
